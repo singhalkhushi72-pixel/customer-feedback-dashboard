@@ -1,0 +1,41 @@
+id,date,customer_name,product,rating,feedback,category
+1,2024-01-05,Alice Johnson,Mobile App,5,"Absolutely love the new update! The interface is clean and intuitive. Best app I've used.",App Experience
+2,2024-01-07,Bob Smith,Customer Support,2,"Support team took forever to respond. Not happy with the wait time at all.",Support
+3,2024-01-09,Carol White,Product Quality,4,"Good quality overall, minor packaging issue but the product itself is excellent.",Product
+4,2024-01-11,David Brown,Mobile App,1,"App crashes constantly. Very frustrating experience. Please fix this ASAP.",App Experience
+5,2024-01-13,Emma Davis,Shipping,5,"Delivery was super fast and packaging was perfect. Highly recommend!",Shipping
+6,2024-01-15,Frank Miller,Product Quality,3,"Average product. Nothing special, but it gets the job done.",Product
+7,2024-01-17,Grace Wilson,Customer Support,5,"The support agent was incredibly helpful and resolved my issue immediately.",Support
+8,2024-01-19,Henry Moore,Mobile App,4,"Great app with lots of features. Would love a dark mode option though.",App Experience
+9,2024-01-21,Isla Taylor,Shipping,2,"Package arrived damaged. Very disappointed with the shipping quality.",Shipping
+10,2024-01-23,Jack Anderson,Product Quality,5,"Outstanding product! Exceeded all my expectations. Will definitely buy again.",Product
+11,2024-02-01,Karen Thomas,Mobile App,3,"App is okay but could use some improvements in navigation.",App Experience
+12,2024-02-03,Liam Jackson,Customer Support,1,"Terrible support experience. My problem was never resolved after 3 days.",Support
+13,2024-02-05,Mia White,Product Quality,5,"Phenomenal quality! This is by far the best product in its category.",Product
+14,2024-02-07,Noah Harris,Shipping,4,"Fast delivery, well packaged. Minor delay but overall great service.",Shipping
+15,2024-02-09,Olivia Martin,Mobile App,5,"Perfect app, works flawlessly. The customer experience is exceptional!",App Experience
+16,2024-02-11,Peter Garcia,Customer Support,4,"Quick response from support team. Friendly and professional staff.",Support
+17,2024-02-13,Quinn Martinez,Product Quality,2,"Product broke after one week of use. Extremely poor build quality.",Product
+18,2024-02-15,Rachel Robinson,Shipping,5,"Wow, arrived next day! Packaging was immaculate. Impressive service.",Shipping
+19,2024-02-17,Sam Clark,Mobile App,3,"Some features are confusing. Better tutorials would help new users.",App Experience
+20,2024-02-19,Tina Rodriguez,Customer Support,5,"Exceptional support! They went above and beyond to help me.",Support
+21,2024-03-01,Uma Lewis,Product Quality,4,"Very satisfied with quality. Premium feel and durable materials.",Product
+22,2024-03-03,Victor Lee,Mobile App,1,"Worst app update ever. Removed features I used daily. Reverting to old version.",App Experience
+23,2024-03-05,Wendy Walker,Shipping,3,"Delivery took longer than expected. Communication could be better.",Shipping
+24,2024-03-07,Xander Hall,Customer Support,5,"Amazing support! Fast, knowledgeable, and genuinely caring team.",Support
+25,2024-03-09,Yara Allen,Product Quality,5,"Superb quality product. Worth every penny. Highly satisfied!",Product
+26,2024-03-11,Zoe Young,Mobile App,4,"Love the app! Minor bugs here and there but regularly updated.",App Experience
+27,2024-03-13,Aaron Hernandez,Shipping,1,"Order lost in transit. Took 3 weeks to receive a replacement. Unacceptable.",Shipping
+28,2024-03-15,Bella King,Customer Support,3,"Average support experience. Got help eventually but took multiple attempts.",Support
+29,2024-03-17,Carlos Wright,Product Quality,4,"Solid product with good durability. Happy with my purchase.",Product
+30,2024-03-19,Diana Lopez,Mobile App,5,"This app has transformed my workflow. Brilliant design and functionality!",App Experience
+31,2024-04-01,Ethan Scott,Customer Support,2,"Rude support agent. Felt dismissed and unhelpful.",Support
+32,2024-04-03,Fiona Green,Shipping,5,"Lightning fast shipping. Product arrived in perfect condition.",Shipping
+33,2024-04-05,George Adams,Product Quality,3,"Decent product, nothing extraordinary. Average value for the price.",Product
+34,2024-04-07,Hannah Baker,Mobile App,4,"Really good app. Wish there were more customization options.",App Experience
+35,2024-04-09,Ian Gonzalez,Customer Support,5,"Top notch customer service! Quick resolution and very professional.",Support
+36,2024-04-11,Julia Nelson,Product Quality,1,"Absolutely terrible quality. Product failed immediately. Requesting refund.",Product
+37,2024-04-13,Kevin Carter,Shipping,4,"Good shipping speed. Packaging could be more eco-friendly.",Shipping
+38,2024-04-15,Laura Mitchell,Mobile App,5,"Flawless experience! The UI is gorgeous and everything works perfectly.",App Experience
+39,2024-04-17,Mark Perez,Customer Support,3,"Okay support. Problem partially resolved. Acceptable but could be better.",Support
+40,2024-04-19,Nancy Roberts,Product Quality,5,"Exceptional product! Premium quality that lasts. Couldn't be happier.",Product
